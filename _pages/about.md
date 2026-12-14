@@ -17,8 +17,8 @@ In 2021, I received the [Chevening Scholarship](https://www.chevening.org/schola
 
 Feel free to reach out!
 <p style="text-align: center;">
-  <a href="https://cvchatbot-rafabastidasr.streamlit.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Try%20my%20CV%20Chatbot-blue?style=for-the-badge&logo=streamlit" alt="CV Chatbot">
+  <a href="#" onclick="document.getElementById('cvbot-btn').click(); return false;">
+    <img src="https://img.shields.io/badge/Try%20my%20CV%20Chatbot-blue?style=for-the-badge" alt="CV Chatbot">
   </a>
 </p>
 
